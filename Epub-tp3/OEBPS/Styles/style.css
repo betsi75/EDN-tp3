@@ -1,0 +1,40 @@
+@font-face {
+  font-family: "Libre Baskerville";
+  src: url("../Fonts/Epub-tp3/OEBPS/Fonts/LibreBaskerville-VariableFont_wght.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* police du système */
+body {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+
+h1 {
+  font-family: "Libre Baskerville", Georgia, serif;  
+  text-align: center;
+  margin-top: 2em;
+  margin-bottom: 1.5em;
+  font-weight: normal;
+  font-size: 3em;
+}
+
+/* Retrait standard pour tous les paragraphes */
+/* Changer à letrine si nécessaire */
+
+p {
+  text-indent: 1.5em;
+  margin-top: 0;
+  margin-bottom: 0.8em;
+  line-height: 1.4em;
+  text-align: justify;
+}
+
+/* Supprimez l'indentation du premier paragraphe suivant un titre ou un séparateur */
+h1 + p,
+h2 + p,
+hr + p,
+blockquote + p {
+  text-indent: 0;
+}
