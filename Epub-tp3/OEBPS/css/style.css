@@ -18,6 +18,8 @@ h1 {
   margin-bottom: 1.5em;
   font-weight: normal;
   font-size: 3em;
+  page-break-before: always;
+  break-before: page;
 }
 
 /* Retrait standard pour tous les paragraphes */
@@ -28,8 +30,8 @@ p {
   margin-top: 0;
   margin-bottom: 0.8em;
   line-height: 1.4em;
-  text-align: justify;
-}
+  text-align: left;
+  /* justified déconseillé -IK */}
 
 /* Supprimez l'indentation du premier paragraphe suivant un titre ou un séparateur */
 h1+p,
@@ -37,4 +39,10 @@ h2+p,
 hr+p,
 blockquote+p {
   text-indent: 0;
+}
+
+#page-titre {
+  page-break-before: always;
+  break-before: auto;
+  margin-top: 3em;
 }

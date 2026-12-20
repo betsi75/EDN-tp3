@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <package
-   version="3.3"
-   xml:lang="en"
+   version="3.0"
+   xml:lang="fr"
    xmlns="http://www.idpf.org/2007/opf"
    unique-identifier="pub-id">
 
@@ -60,20 +60,36 @@
    </metadata>
 
    <manifest>
-      <item id="toto"
-         href="book.html"
-         media-type="application/xhtml+xml" />
-      <item id="couverture"
-         href="images/cover.png"
-         media-type="image/png" />
-      <item id="nav"
-         href="nav.html"
-         media-type="application/xhtml+xml"
-         properties="nav" />
+      <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav" />
+      <item id="css" href="css/style.css" media-type="text/css" />
+      <item id="couverture" href="text/couverture.xhtml" media-type="application/xhtml+xml" />
+      <item id="img-couverture" href="images/couverture.jpg" media-type="image/jpeg"
+         properties="cover-image" />
+      <item id="titre" href="text/titre.xhtml" media-type="application/xhtml+xml" />
+      <item id="bio" href="text/bio.xhtml" media-type="application/xhtml+xml" />
+      <item id="img-flaubert" href="images/Gustave_Flaubert.jpg" media-type="image/jpeg" />
+      <item id="ch-01" href="text/ch-01.xhtml" media-type="application/xhtml+xml" />
+      <item id="img-01" href="images/ch-01.png" media-type="image/png" />
+      <item id="ch-02" href="text/ch-02.xhtml" media-type="application/xhtml+xml" />
+      <item id="img-02" href="images/ch-02.png" media-type="image/png" />
+      <item id="ch-03" href="text/ch-03.xhtml" media-type="application/xhtml+xml" />
+      <item id="img-03" href="images/ch-03.png" media-type="image/png" />
+      <item id="ch-04" href="text/ch-04.xhtml" media-type="application/xhtml+xml" />
+      <item id="img-04" href="images/ch-04.png" media-type="image/png" />
+      <item id="ch-05" href="text/ch-05.xhtml" media-type="application/xhtml+xml" />
+      <item id="img-05" href="images/ch-05.png" media-type="image/png" />
+      <item id="font" href="fonts/LibreBaskerville-VariableFont_wght.ttf" media-type="font/ttf" />
    </manifest>
 
    <spine>
-      <itemref
-         idref="toto" />
+      <itemref idref="couverture" linear="yes" />
+      <itemref idref="titre" />
+      <itemref idref="nav" />
+      <itemref idref="bio" />
+      <itemref idref="ch-01" />
+      <itemref idref="ch-02" />
+      <itemref idref="ch-03" />
+      <itemref idref="ch-04" />
+      <itemref idref="ch-05" />
    </spine>
 </package>
