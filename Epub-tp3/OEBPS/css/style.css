@@ -1,6 +1,6 @@
 @font-face {
   font-family: "Libre Baskerville";
-  src: url("../Fonts/Epub-tp3/OEBPS/Fonts/LibreBaskerville-VariableFont_wght.ttf") format("truetype");
+  src: url("../Fonts/LibreBaskerville-VariableFont_wght.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
@@ -12,7 +12,7 @@ body {
 
 
 h1 {
-  font-family: "Libre Baskerville", Georgia, serif;  
+  font-family: "Libre Baskerville", Georgia, serif;
   text-align: center;
   margin-top: 2em;
   margin-bottom: 1.5em;
@@ -32,9 +32,9 @@ p {
 }
 
 /* Supprimez l'indentation du premier paragraphe suivant un titre ou un séparateur */
-h1 + p,
-h2 + p,
-hr + p,
-blockquote + p {
+h1+p,
+h2+p,
+hr+p,
+blockquote+p {
   text-indent: 0;
 }
