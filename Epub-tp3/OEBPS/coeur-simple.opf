@@ -3,60 +3,64 @@
    version="3.0"
    xml:lang="fr"
    xmlns="http://www.idpf.org/2007/opf"
-   unique-identifier="pub-id">
+   unique-identifier="github">
 
    <metadata
       xmlns:dc="http://purl.org/dc/elements/1.1/">
 
       <dc:identifier
-         id="pub-id">
-         urn:uuid:B9B412F2-CAAD-4A44-B91F-A375068478A0
+         id="github"> https://github.com/betsi75/EDN-tp3/ <!-- à faute d'avoir un URI ou un ISBN -->
       </dc:identifier>
 
       <dc:language>
-         en
+         fr
       </dc:language>
 
       <dc:title>
-         As You Like It
+         Un cœur simple
       </dc:title>
 
       <dc:creator
          id="creator">
-         William Shakespeare
+         Gustave Flaubert
       </dc:creator>
 
-      <meta
-         property="dcterms:modified">
-         2000-03-24T00:00:00Z
-      </meta>
-
       <dc:publisher>
-         Project Gutenberg
+         Éditions Dominguez Krasnova
       </dc:publisher>
 
-      <dc:date>
-         2000-03-24
+      <dc:dateSubmitted>
+         2026-12-26
+      </dc:dateSubmitted>
+
+      <dc:date> 1877-04-24 <!-- https://fr.wikipedia.org/wiki/Trois_Contes -->
       </dc:date>
 
-      <meta
-         property="dcterms:dateCopyrighted">
-         9999-01-01
-      </meta>
+      <dc:description>
+         Description may include but is not limited to: an abstract, a table of contents, a
+         graphical representation, or a free-text account of the resource.
+      </dc:description>
 
-      <dc:identifier
-         id="isbn13">
-         urn:isbn:9780741014559
-      </dc:identifier>
+      <dc:format>
+         application/epub+zip
+      </dc:format>
 
-      <dc:identifier
-         id="isbn10">
-         0-7410-1455-6
-      </dc:identifier>
+      <dc:source>
+         http://abu.cnam.fr/cgi-bin/go?uncoeur3
+      </dc:source>
 
-      <link
-         rel="xml-signature"
-         href="../META-INF/signatures.xml#AsYouLikeItSignature" />
+      <dc:rights>
+         https://creativecommons.org/licenses/by/4.0/
+      </dc:rights>
+
+      <dc:rightsHolder>
+         Beatriz Dominguez et Ilona Krasnova
+      </dc:rightsHolder>
+   
+      <dc:subject>
+
+      </dc:subject>
+
    </metadata>
 
    <manifest>
