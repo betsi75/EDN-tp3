@@ -26,12 +26,14 @@ h1 {
 /* Changer à letrine si nécessaire */
 
 p {
-  text-indent: 1.5em;
   margin-top: 0;
-  margin-bottom: 0.8em;
+  margin-bottom: 0em;
   line-height: 1.4em;
   text-align: left;
-  /* justified déconseillé -IK */}
+  widows: 2;
+  orphans: 2;
+  /* justified déconseillé -IK */
+}
 
 /* Supprimez l'indentation du premier paragraphe suivant un titre ou un séparateur */
 h1+p,
@@ -46,3 +48,24 @@ blockquote+p {
   break-before: auto;
   margin-top: 3em;
 }
+
+
+h1+p,
+h2+p,
+p.first {
+  text-indent: 0;
+}
+
+/* https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/shape-outside */
+.illustration {
+  width: 25%;
+  float: left;
+  margin 1em;
+}
+
+@media screen and (max-width: 30em) {
+  .illustration {
+    float: none;
+    display: block;
+    width: 70%;
+  }
