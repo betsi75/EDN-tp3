@@ -23,16 +23,27 @@ h1 {
 }
 
 /* Retrait standard pour tous les paragraphes */
-/* Changer à letrine si nécessaire */
 
 p {
-  margin-top: 0;
-  margin-bottom: 0em;
   line-height: 1.4em;
   text-align: left;
   widows: 2;
   orphans: 2;
   /* justified déconseillé -IK */
+}
+
+p.premierline {
+  text-indent: 0; 
+}
+
+span.lettrine {
+  float: left;
+  font-size: 3.2em;       
+  line-height: 0.85;      /* Évite que la première line de descendre */
+  padding-top: 0.05em;    /* Ajuste vertical */
+  padding-right: 0.10em;  /* séparation du texte à droite */
+  padding-bottom: 0;
+  font-family: "Libre Baskerville", Georgia, serif;
 }
 
 /* Supprimez l'indentation du premier paragraphe suivant un titre ou un séparateur */
@@ -60,7 +71,7 @@ p.first {
 .illustration {
   width: 25%;
   float: left;
-  margin 1em;
+  margin: 1em 2em;
 }
 
 @media screen and (max-width: 30em) {
@@ -69,3 +80,4 @@ p.first {
     display: block;
     width: 70%;
   }
+   }
