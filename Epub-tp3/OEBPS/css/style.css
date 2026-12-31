@@ -8,6 +8,9 @@
 /* police du système */
 body {
   font-family: Georgia, "Times New Roman", serif;
+  max-width: 34em;
+  margin: 0 auto;
+  padding: 0 1em;
 }
 
 
@@ -25,6 +28,8 @@ h1 {
 /* Retrait standard pour tous les paragraphes */
 
 p {
+  margin: 0;
+  text-indent: 1.5em;
   line-height: 1.4em;
   text-align: left;
   widows: 2;
@@ -32,17 +37,16 @@ p {
   /* justified déconseillé -IK */
 }
 
-p.premierline {
-  text-indent: 0; 
-}
-
-span.lettrine {
-  float: left;
-  font-size: 3.2em;       
-  line-height: 0.85;      /* Évite que la première line de descendre */
-  padding-top: 0.05em;    /* Ajuste vertical */
-  padding-right: 0.10em;  /* séparation du texte à droite */
-  padding-bottom: 0;
+h1 + p::first-letter {
+  /* float: left; */
+  font-size: 3.2em;
+  vertical-align: baseline;
+  line-height: 1;
+  /* Évite que la première line de descendre */
+  /* padding-top: 0.05em;    Ajuste vertical */
+  padding-right: 0.10em;
+  /* séparation du texte à droite */
+  /* padding-bottom: 0; */
   font-family: "Libre Baskerville", Georgia, serif;
 }
 
@@ -50,7 +54,8 @@ span.lettrine {
 h1+p,
 h2+p,
 hr+p,
-blockquote+p {
+blockquote+p,
+p.premierline {
   text-indent: 0;
 }
 
@@ -79,5 +84,6 @@ p.first {
     float: none;
     display: block;
     width: 70%;
+    margin: 1.5em auto;
   }
-   }
+}
